@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Md. Mahdi Hasan Rahat | EEE Student &amp; Researcher</title>
+<meta name="description" content="Md. Mahdi Hasan Rahat, EEE student at RUET working on machine learning for power systems, grid inertia forecasting and embedded energy systems.">
+<meta name="theme-color" content="#2447F5">
+<meta property="og:title" content="Md. Mahdi Hasan Rahat">
+<meta property="og:description" content="EEE student at RUET. Machine learning for power systems.">
+<meta property="og:image" content="profile.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232447F5'/%3E%3Cpath d='M3 17c4-12 7-12 10 0s6 12 10 0 4-6 6-3' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F5FB;--panel:#fff;--ink:#0F1B33;--mute:#56627A;--line:#D9E0EE;--blue:#2447F5;--cu:#C95F14;--teal:#0B8577;--soft:#E4EAFA;--d:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--b:"Public Sans","Segoe UI",system-ui,sans-serif}
+[data-theme=dark]{--bg:#0C1526;--panel:#131F36;--ink:#E8EEFA;--mute:#9DAAC6;--line:#25345A;--blue:#8199FF;--cu:#F2A15C;--teal:#3CCDB8;--soft:#1A2A4A}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--b);-webkit-font-smoothing:antialiased}
+img{max-width:100%}a{color:inherit}
+.w{width:min(1120px,100% - 2rem);margin-inline:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.sr{position:absolute;left:-999px}.sr:focus{left:1rem;top:1rem;background:var(--panel);padding:.5rem 1rem;z-index:99}
+#pg{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--cu);transform:scaleX(0);transform-origin:0 50%;z-index:30}
+header{position:sticky;top:0;z-index:20;background:var(--bg);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1rem;padding-block:.7rem}
+.brand{font:800 1.15rem var(--d);text-decoration:none;display:flex;align-items:center;gap:.5rem;margin-right:auto}
+.brand svg{width:28px;height:28px}
+nav{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
+nav a{padding:.4rem .8rem;border-radius:999px;text-decoration:none;color:var(--mute);font-weight:500;font-size:.94rem;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--soft);color:var(--ink)}
+.ic{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:1.1rem}
+.hero{padding-block:clamp(2.5rem,7vw,5.5rem) 3.5rem;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:.6rem;padding:.3rem .9rem .3rem .3rem;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:.9rem;font-weight:500}
+.tag img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+h1{font:800 clamp(2.5rem,6.4vw,4.6rem)/1 var(--d);letter-spacing:-.035em;margin:1.2rem 0 1rem}
+.lead{color:var(--mute);font-size:1.12rem;max-width:34rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{padding:.75rem 1.4rem;border-radius:10px;text-decoration:none;border:1px solid var(--line);background:var(--panel);cursor:pointer;font:600 1rem var(--b);color:var(--ink);transition:transform .15s}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}
+[data-theme=dark] .btn.p{color:#0C1526}
+.btn:hover{transform:translateY(-2px)}
+.scope{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:1.2rem}
+.scope h2{font:700 1.05rem var(--d)}
+canvas{width:100%;height:230px;display:block;margin:.6rem 0}
+.rg{display:flex;align-items:center;gap:.8rem;font-size:.92rem}
+.rg input{flex:1;accent-color:var(--blue)}
+.rd{display:flex;gap:2rem;margin:.9rem 0 .5rem}
+.rd b{display:block;font:800 1.6rem/1.1 var(--d);color:var(--blue)}
+.rd span,.note{font-size:.85rem;color:var(--mute)}
+.sec{padding-block:clamp(3rem,7vw,5.5rem);border-top:1px solid var(--line)}
+.sec>.w>h2{font:800 clamp(1.9rem,4.2vw,2.8rem)/1.1 var(--d);letter-spacing:-.025em}
+.sub{color:var(--mute);margin:.6rem 0 2rem;max-width:40rem}
+.ab{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.ph{aspect-ratio:4/5;width:100%;object-fit:cover;border-radius:28px 6px 28px 6px;box-shadow:12px 12px 0 var(--soft)}
+.ab p{max-width:38rem;margin-bottom:1rem}
+.facts{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;margin-top:1.6rem}
+.facts div{border-left:3px solid var(--cu);padding-left:.9rem}
+.facts b{display:block;font:800 1.5rem/1.2 var(--d)}
+.facts span{font-size:.88rem;color:var(--mute)}
+.fl{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.fl button{padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:500 .92rem var(--b);cursor:pointer}
+.fl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.8rem}
+.sk{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:4px 12px 12px 4px;padding:.8rem 1rem}
+.sk b{display:block;font-family:var(--d);font-size:1.05rem}
+.sk span{font-size:.85rem;color:var(--mute)}
+.wk{display:grid;grid-template-columns:1.15fr 1fr;gap:1.2rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.6rem}
+.card.r{border-left:5px solid var(--blue)}
+.card h3{font:700 1.3rem/1.25 var(--d);margin:.9rem 0}
+.card p{color:var(--mute)}
+.pill{display:inline-block;padding:.2rem .8rem;border-radius:999px;background:var(--soft);font-size:.84rem;font-weight:600}
+.pill::before{content:"";display:inline-block;width:.5rem;height:.5rem;border-radius:50%;background:var(--cu);margin-right:.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+.tags span{padding:.15rem .6rem;border-radius:4px;background:var(--soft);font-size:.82rem}
+.tl{list-style:none;padding:0;border-left:2px solid var(--line);margin-left:.5rem}
+.tl li{position:relative;padding:0 0 1.8rem 1.6rem}
+.tl li::before{content:"";position:absolute;left:-.55rem;top:.35rem;width:.9rem;height:.9rem;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.tl li:first-child::before{background:var(--cu);border-color:var(--cu)}
+.tl small{display:block;font-weight:600;color:var(--blue);font-size:.9rem}
+.tl h3{font:700 1.15rem/1.3 var(--d)}
+.tl p{color:var(--mute);font-size:.95rem}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:1rem .2rem;display:flex;align-items:center;gap:1rem;font:700 1.1rem var(--d);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--blue)}
+details[open] summary::after{content:"\2212"}
+summary span{font:400 .9rem var(--b);color:var(--mute);margin-left:auto}
+.lb{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.7rem;padding-bottom:1.2rem}
+.lb div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem}
+.lb b{display:block;font-weight:600}
+.lb small{color:var(--mute)}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));grid-auto-rows:190px;grid-auto-flow:dense;gap:.8rem}
+.gl button{position:relative;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--soft);cursor:zoom-in;color:var(--mute);font:inherit}
+.gl button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gl button:nth-child(4){grid-row:span 2}
+.gl img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gl button:hover img{transform:scale(1.04)}
+.gl .m{cursor:default}.gl .m img{display:none}
+.gl .m::after{content:attr(data-s);position:absolute;inset:0;display:grid;place-items:center;padding:1rem;font-size:.9rem}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:90vh;overflow:visible}
+dialog::backdrop{background:rgba(6,12,24,.86)}
+dialog img{max-height:80vh;border-radius:12px;display:block;margin:auto}
+dialog p{color:#fff;text-align:center;margin-top:.6rem}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.lk{display:grid;gap:.7rem;align-content:start}
+.lk a,.lk button{display:flex;justify-content:space-between;align-items:center;gap:1rem;text-decoration:none;padding:.9rem 1.1rem;background:var(--panel);border:1px solid var(--line);border-radius:12px;font:600 1rem var(--b);color:var(--ink);cursor:pointer;text-align:left}
+.lk a:hover,.lk button:hover{border-color:var(--blue)}
+.lk span{color:var(--mute);font-size:.9rem;font-weight:400;overflow-wrap:anywhere}
+.f{display:grid;gap:.6rem;align-content:start}
+.f label{font-weight:600;font-size:.92rem}
+.f input,.f textarea{width:100%;padding:.75rem .9rem;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit}
+.f .btn{justify-self:start;margin-top:.4rem}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-size:.92rem}
+#up{position:fixed;right:1rem;bottom:1rem;opacity:0;pointer-events:none;transition:opacity .2s}
+#up.s{opacity:1;pointer-events:auto}
+@media(max-width:860px){.hero,.ab,.wk,.ct{grid-template-columns:1fr}.ph{max-width:300px}.bar{flex-wrap:wrap}nav{order:3;width:100%}}
+@media(max-width:600px){.gl{grid-template-columns:1fr 1fr}.gl button:nth-child(1){grid-column:span 2}.gl button:nth-child(4){grid-row:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<div id="pg"></div>
+<header><div class="w bar">
+<a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--blue)"/><path d="M3 17c4-12 7-12 10 0s6 12 10 0 4-6 6-3" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>Rahat</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#education">Education</a><a href="#labs">Labs</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="th" aria-label="Switch colour theme"></button>
+</div></header>
+<main id="main">
+<section class="w hero" id="top">
+<div>
+<span class="tag"><img src="profile.jpg" alt="" width="36" height="36">Open to research collaboration</span>
+<h1>Md. Mahdi Hasan Rahat</h1>
+<p class="lead">Third-year Electrical &amp; Electronic Engineering student at RUET. I apply machine learning to power systems and build embedded energy hardware.</p>
+<div class="btns"><a class="btn p" href="#work">See my research</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="scope">
+<h2>Grid frequency after a generator trip</h2>
+<canvas id="cv" role="img" aria-label="Chart of grid frequency dropping and recovering after a generator trip"></canvas>
+<div class="rg"><label for="hr">Grid inertia</label><input id="hr" type="range" min="1.5" max="8" step=".1" value="5"><output id="ho">5.0 s</output></div>
+<div class="rd"><div><b id="nd">-</b><span>Lowest frequency</span></div><div><b id="rc">-</b><span>Initial rate of change</span></div></div>
+<p class="note">Illustrative single-area model with a 10% generation loss. Lower inertia means a faster, deeper drop, which is why forecasting inertia matters.</p>
+</div>
+</section>
+
+<section class="sec" id="about"><div class="w">
+<h2>About</h2><p class="sub">Where electrical engineering meets machine learning.</p>
+<div class="ab"><img class="ph" src="profile.jpg" alt="Portrait of Md. Mahdi Hasan Rahat">
+<div>
+<p>I am a third-year student in Electrical &amp; Electronic Engineering at Rajshahi University of Engineering &amp; Technology (RUET), Bangladesh, and I am currently in my even semester.</p>
+<p>My work sits between power systems and artificial intelligence. I am building probabilistic, physics-informed deep-learning models to forecast grid inertia and assess risk, and I prototype embedded hardware for solar-first energy management.</p>
+<p>My toolkit spans Python, MATLAB and C, with LaTeX for papers and reports. I am building a foundation for graduate research in intelligent energy systems.</p>
+<div class="facts"><div><b>3rd year</b><span>EEE at RUET, since 2022</span></div><div><b>5.00</b><span>GPA in PSC, JSC, SSC and HSC</span></div><div><b>3 years</b><span>Technical Scholarship at RUET</span></div></div>
+</div></div>
+</div></section>
+
+<section class="sec" id="skills"><div class="w">
+<h2>Skills</h2><p class="sub">Languages, design tools and AI methods I work with.</p>
+<div class="fl" id="fl"></div><div class="sg" id="sg"></div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+<h2>Research and projects</h2><p class="sub">One paper in progress and one hardware build.</p>
+<div class="wk">
+<article class="card r"><span class="pill">Journal paper in progress</span>
+<h3>Physics-Informed Probabilistic Forecasting and Risk Assessment of Grid Inertia Using Parallel CNN–BiLSTM–BiGRU Fusion</h3>
+<p>Forecasts power-system inertia with three deep-learning branches run in parallel and fused, adds physical constraints so predictions stay realistic, and outputs probabilities so operators can judge risk.</p>
+<div class="tags"><span>Deep learning</span><span>Probabilistic forecasting</span><span>Physics-informed</span><span>Power systems</span></div></article>
+<article class="card"><span class="pill">Project</span>
+<h3>ESP32-Based Intelligent Hybrid Power Management System with Solar-Priority Source Selection and Remote Monitoring</h3>
+<p>Chooses the active power source automatically, always putting solar first, and reports system status remotely so it can be watched from anywhere.</p>
+<div class="tags"><span>ESP32</span><span>Solar priority</span><span>Source selection</span><span>Remote monitoring</span></div></article>
+</div></div></section>
+
+<section class="sec" id="education"><div class="w">
+<h2>Education</h2><p class="sub">Board results of GPA 5.00 at every level, with scholarships along the way.</p>
+<ol class="tl">
+<li><small>2022 to present</small><h3>B.Sc. in Electrical &amp; Electronic Engineering</h3><p>Rajshahi University of Engineering &amp; Technology (RUET). Technical Scholarship in 1st, 2nd and 3rd year.</p></li>
+<li><small>Higher Secondary Certificate</small><h3>New Govt. Degree College</h3><p>Completed HSC with GPA 5.00 out of 5.00.</p></li>
+<li><small>SSC 2020</small><h3>Harimohan Govt. High School, Chapainawabganj</h3><p>GPA 5.00 and General Scholarship.</p></li>
+<li><small>JSC 2017</small><h3>Harimohan Govt. High School, Chapainawabganj</h3><p>GPA 5.00 and Talentpool Scholarship.</p></li>
+<li><small>PSC 2014</small><h3>Nawabganj Model Govt. Primary School</h3><p>GPA 5.00 and Talentpool Scholarship.</p></li>
+</ol></div></section>
+
+<section class="sec" id="labs"><div class="w">
+<h2>Lab courses completed</h2><p class="sub">Sessional courses from the first year odd semester to the third year odd semester, taken from the RUET EEE syllabus.</p>
+<div id="lab"></div>
+</div></section>
+
+<section class="sec" id="gallery"><div class="w">
+<h2>Gallery</h2><p class="sub">Moments from campus, labs and projects. Select a photo to enlarge it.</p>
+<div class="gl" id="gl"></div>
+</div></section>
+
+<section class="sec" id="contact"><div class="w">
+<h2>Contact</h2><p class="sub">For research collaboration, projects or questions, write to me here.</p>
+<div class="ct">
+<div class="lk">
+<a href="mailto:rahatmh623@gmail.com">Email<span>rahatmh623@gmail.com</span></a>
+<a href="https://wa.me/8801741127148" target="_blank" rel="noopener">WhatsApp<span>01741127148</span></a>
+<a href="https://www.linkedin.com/in/md-mahdi-hasan-rahat" target="_blank" rel="noopener">LinkedIn<span>md-mahdi-hasan-rahat</span></a>
+<a href="https://www.facebook.com/share/1Cc32co7ob/" target="_blank" rel="noopener">Facebook<span>Profile</span></a>
+<button id="cp" type="button">Copy email address<span></span></button>
+</div>
+<form class="f" id="fm"><label for="nm">Your name</label><input id="nm" required><label for="ms">Message</label><textarea id="ms" rows="5" required></textarea><button class="btn p" type="submit">Send by email</button></form>
+</div></div></section>
+</main>
+<footer><div class="w">&copy; <span id="yr"></span> Md. Mahdi Hasan Rahat. Made with plain HTML, CSS and JavaScript.</div></footer>
+<button class="ic" id="up" aria-label="Back to top">&uarr;</button>
+<dialog id="lb"><img alt=""><p></p><button class="ic" id="lc" aria-label="Close photo" style="position:absolute;top:-3rem;right:0">&times;</button></dialog>
+
+<script>
+const $=s=>document.querySelector(s),root=document.documentElement;
+
+/* Photos: edit this list. Put files in an images/ folder. Missing files show a placeholder. */
+const P=[['profile.jpg','Md. Mahdi Hasan Rahat'],['images/photo-1.jpg',''],['images/photo-2.jpg',''],['images/photo-3.jpg',''],['images/photo-4.jpg',''],['images/photo-5.jpg','']];
+
+/* Skills */
+const K={prog:['Programming','--blue'],sim:['Simulation and design','--cu'],ai:['AI','--teal']};
+const S=[['C programming','prog','Systems and embedded code'],['Python','prog','Data analysis and ML'],['MATLAB','prog','Numerical computing and simulation'],['LaTeX','prog','Papers and reports'],['Multisim','sim','Circuit simulation'],['ModelSim','sim','HDL simulation'],['Microwind','sim','CMOS and VLSI layout'],['EagleCAD','sim','PCB design'],['SolidWorks','sim','3D mechanical CAD'],['Tinkercad','sim','Circuit prototyping'],['Machine Learning','ai','Models for engineering data'],['Deep Learning','ai','CNN, BiLSTM and BiGRU networks']];
+const fl=$('#fl'),sg=$('#sg');
+sg.innerHTML=S.map(([n,k,d])=>`<div class="sk" data-k="${k}" style="--c:var(${K[k][1]})"><b>${n}</b><span>${d}</span></div>`).join('');
+[['all','All'],...Object.entries(K).map(([k,v])=>[k,v[0]])].forEach(([k,l],i)=>{const b=document.createElement('button');b.textContent=l;b.setAttribute('aria-pressed',i==0);b.onclick=()=>{[...fl.children].forEach(x=>x.setAttribute('aria-pressed',x==b));sg.querySelectorAll('.sk').forEach(c=>c.hidden=k!='all'&&c.dataset.k!=k)};fl.append(b)});
+
+/* Lab courses (from the RUET EEE syllabus) */
+const L=[['First year, odd semester',[['EEE 1102','Electrical Circuits Sessional',1.5],['CSE 1112','Computer Programming Sessional',1.5],['Phy 1112','Physics Sessional',.75],['Hum 1112','Technical English Sessional',.75]]],
+['First year, even semester',[['EEE 1202','Electrical Circuits Sessional',.75],['EEE 1204','Electronics Sessional',1.5],['Chem 1212','Chemistry Sessional',.75],['ME 1200','Engineering Drawing',.75]]],
+['Second year, odd semester',[['EEE 2104','Electronics Sessional',1.5],['EEE 2114','Digital Electronics I Sessional',.75],['ME 2102','Basic Mechanical Engineering Sessional',.75]]],
+['Second year, even semester',[['EEE 2208','Electrical Machines I Sessional',1.5],['EEE 2212','Measurements and Instrumentation Sessional',1.5],['EEE 2214','VLSI Circuits and Design I Sessional',1.5]]],
+['Third year, odd semester',[['EEE 3100','Electronics Shop Practice',1.5],['EEE 3106','Control System Engineering Sessional',.75],['EEE 3108','Electrical Machines II Sessional',1.5],['EEE 3110','Computational Methods in Engineering Sessional',1.5],['EEE 3118','Communication Engineering I Sessional',.75]]]];
+$('#lab').innerHTML=L.map(([t,c],i)=>`<details${i?'':' open'}><summary>${t}<span>${c.length} labs, ${c.reduce((a,x)=>a+x[2],0)} credits</span></summary><div class="lb">${c.map(([n,m,r])=>`<div><b>${m}</b><small>${n}, ${r.toFixed(2)} credits</small></div>`).join('')}</div></details>`).join('');
+
+/* Gallery and lightbox */
+const gl=$('#gl'),lb=$('#lb'),li=lb.querySelector('img');
+P.forEach(([s,c])=>{const b=document.createElement('button'),i=new Image();i.src=s;i.alt=c;i.loading='lazy';i.onerror=()=>{b.className='m';b.dataset.s='Add '+s};b.append(i);b.setAttribute('aria-label',c||'Open photo');b.onclick=()=>{if(b.className=='m')return;li.src=s;li.alt=c;lb.querySelector('p').textContent=c;lb.showModal()};gl.append(b)});
+$('#lc').onclick=()=>lb.close();lb.onclick=e=>{if(e.target==lb)lb.close()};
+
+/* Grid frequency demo: simple swing-equation model with governor response */
+const cv=$('#cv'),cx=cv.getContext('2d'),hr=$('#hr');let s,pr=1,af;
+function sim(H){const f=50,dP=.1,R=.05,T=6,dt=.05;let d=0,g=0,m=0;const a=Array(40).fill(0);for(let i=0;i<400;i++){a.push(d);const x=f/(2*H)*(-dP+g-d/f),y=(-d/(R*f)-g)/T;d+=x*dt;g+=y*dt;m=Math.min(m,d)}return{a,m,r:f*dP/(2*H)}}
+function draw(p){
+ const r=cv.getBoundingClientRect(),q=devicePixelRatio||1,w=r.width,h=r.height;
+ if(!w||!s)return;
+ cv.width=w*q;cv.height=h*q;cx.setTransform(q,0,0,q,0,0);
+ const c=n=>getComputedStyle(root).getPropertyValue(n).trim(),lo=48,hi=50.4,L0=54,X=i=>L0+i/439*(w-L0-12),Y=v=>10+(hi-v)/(hi-lo)*(h-34);
+ cx.font='12px '+c('--b');cx.textBaseline='middle';cx.fillStyle=c('--mute');
+ [48,48.5,49,49.5,50].forEach(v=>{cx.strokeStyle=v==49.5?c('--cu'):c('--line');cx.setLineDash(v==49.5?[6,5]:[]);cx.lineWidth=1;cx.beginPath();cx.moveTo(L0,Y(v));cx.lineTo(w-12,Y(v));cx.stroke();cx.fillText(v.toFixed(1)+' Hz',2,Y(v))});
+ cx.setLineDash([]);cx.fillText('22 s window, generator trips at 2 s',L0,h-8);
+ cx.strokeStyle=c('--blue');cx.lineWidth=2.6;cx.lineJoin='round';cx.beginPath();
+ const n=Math.floor(440*p);for(let i=0;i<n;i++){const y=Y(50+s.a[i]);i?cx.lineTo(X(i),y):cx.moveTo(X(i),y)}cx.stroke();
+}
+function upd(){const H=+hr.value;s=sim(H);$('#ho').textContent=H.toFixed(1)+' s';$('#nd').textContent=(50+s.m).toFixed(2)+' Hz';$('#rc').textContent=s.r.toFixed(2)+' Hz/s';draw(pr)}
+function play(){const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;pr=rm?1:0;upd();if(rm)return;const t0=performance.now();(function f(t){pr=Math.min(1,(t-t0)/1600);draw(pr);if(pr<1)af=requestAnimationFrame(f)})(t0)}
+hr.oninput=()=>{cancelAnimationFrame(af);pr=1;upd()};
+addEventListener('resize',()=>draw(pr));
+
+/* Theme */
+const th=$('#th');let cur;
+try{cur=localStorage.getItem('t')}catch(e){}
+cur=cur||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+function setT(t){cur=t;root.dataset.theme=t;th.textContent=t=='dark'?'\u2600':'\u263E';try{localStorage.setItem('t',t)}catch(e){}draw(pr)}
+th.onclick=()=>setT(cur=='dark'?'light':'dark');
+
+/* Nav highlight, progress bar, back to top */
+const links=[...document.querySelectorAll('nav a')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section[id]').forEach(x=>io.observe(x));
+const pg=$('#pg'),up=$('#up');
+addEventListener('scroll',()=>{const m=root.scrollHeight-innerHeight;pg.style.transform='scaleX('+(m>0?scrollY/m:0)+')';up.classList.toggle('s',scrollY>700)},{passive:true});
+up.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* Contact */
+const cp=$('#cp');cp.onclick=async()=>{const sp=cp.querySelector('span');try{await navigator.clipboard.writeText('rahatmh623@gmail.com');sp.textContent='Copied'}catch(e){sp.textContent='Copy failed'}setTimeout(()=>sp.textContent='',2500)};
+$('#fm').onsubmit=e=>{e.preventDefault();location.href='mailto:rahatmh623@gmail.com?subject='+encodeURIComponent('Message from '+$('#nm').value)+'&body='+encodeURIComponent($('#ms').value)};
+$('#yr').textContent=new Date().getFullYear();
+
+setT(cur);play();
+</script>
+</body>
+</html>
